@@ -1,0 +1,14 @@
+# Dataset (se descarga de Kaggle, no se sube)
+datos/
+CEDAR*/
+signatures/
+
+# Salidas de ejecuciones locales
+resultados_local/
+*.zip
+
+# Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+entorno/
+.venv/
