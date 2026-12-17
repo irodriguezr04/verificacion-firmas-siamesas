@@ -1,0 +1,7 @@
+# Probado en Kaggle con Python 3.13, torch 2.11.0 y torchvision 0.26.0
+torch>=2.2
+torchvision>=0.17
+numpy
+pillow
+matplotlib
+scikit-learn

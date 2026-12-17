@@ -1,0 +1,32 @@
+[
+  {
+    "exactitud": 0.8401162790697675,
+    "FAR": 0.21875,
+    "FRR": 0.08552631578947369,
+    "modelo": "Siamesa CNN desde cero - 1 referencia(s)",
+    "umbral (de validación)": 0.4026724100112915,
+    "EER val": 0.2557957393483709,
+    "EER test": 0.17146381578947367,
+    "AUC test": 0.9186540570175439
+  },
+  {
+    "exactitud": 0.8575581395348837,
+    "FAR": 0.16145833333333334,
+    "FRR": 0.11842105263157894,
+    "modelo": "Siamesa CNN desde cero - 3 referencia(s)",
+    "umbral (de validación)": 0.3320578634738922,
+    "EER val": 0.2199248120300752,
+    "EER test": 0.13939144736842107,
+    "AUC test": 0.935546875
+  },
+  {
+    "exactitud": 0.8401162790697675,
+    "FAR": 0.109375,
+    "FRR": 0.2236842105263158,
+    "modelo": "Siamesa CNN desde cero - 5 referencia(s)",
+    "umbral (de validación)": 0.30925869941711426,
+    "EER val": 0.1892230576441103,
+    "EER test": 0.15967653508771934,
+    "AUC test": 0.924719024122807
+  }
+]

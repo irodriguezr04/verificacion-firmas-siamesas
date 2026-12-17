@@ -1,0 +1,5 @@
+modelo;exactitud;FAR;FRR;EER test;AUC test;EER val;umbral (de validación)
+Línea base (píxeles);0.4826;0.8972;0.1377;0.4853;0.5222;0.4708;3.5275
+Siamesa CNN desde cero;0.8207;0.1762;0.1825;0.1798;0.9078;0.2008;0.3364
+Siamesa MobileNetV2 fine-tuning;0.7443;0.3605;0.1508;0.243;0.8343;0.2704;0.4375
+Siamesa MobileNetV2 congelada;0.7523;0.2894;0.2061;0.2457;0.8268;0.235;0.4162
